@@ -1,4 +1,5 @@
 # BMI Calculator
+This project was developed as part of the Oasis Infobyte Python Programming Internship.
 
 ## Project description
 This is a command-line BMI (Body Mass Index)calculator developed using python.The program asks the user to enter their name, weight (in kilograms), and height (in meters). Then it calculates the BMI using the formular and gives the BMI of the user and categorizes it into the BMI category.
